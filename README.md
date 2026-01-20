@@ -1,16 +1,24 @@
-# memory_game
+# Memory Game
 
-A new Flutter project.
+## Description
 
-## Getting Started
+Memory Game is a simple browser-based game built with Flutter and the Flame game engine.  
+The goal of the game is to improve the player’s memory by finding matching pairs of cards within a limited number of moves.
 
-This project is a starting point for a Flutter application.
+The game includes three levels with increasing difficulty. Each level has a different grid size and a move limit, making the game more challenging as the player progresses. Player progress is saved automatically, so completed levels remain unlocked between sessions.
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Live Application
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+The game is deployed and playable at:
+
+**https://vanessa-pihlaja.github.io/memory-game/**
+
+---
+
+## Technologies Used
+
+- Flutter
+- Flame game engine
+- GitHub Pages (deployment)
